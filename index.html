@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Principal y Variantes de Marca -->
+  <!-- SEO Principal y Variantes de Marca (Sin referencias a válvulas) -->
   <title>NoxFlow Process Solutions | Instrumentación y Control de Procesos</title>
   <meta name="description" content="NoxFlow Process Solutions: comercialización e integración especializada en instrumentación mecánica, sensores electrónicos y control de procesos industriales en México.">
-  <meta name="keywords" content="NoxFlow, NoxFlow Process, NoxFlow Process Solutions, NoxFlow Procesos, instrumentación industrial, sensores electrónicos, control de procesos, válvulas e instrumentación México">
+  <meta name="keywords" content="NoxFlow, NoxFlow Process, NoxFlow Process Solutions, NoxFlow Procesos, instrumentación industrial, sensores electrónicos, control de procesos, metrología e instrumentación México">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://noxflowprocess.com/">
 
@@ -17,13 +17,15 @@
   <meta property="og:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta property="og:description" content="Soluciones técnicas en instrumentación mecánica, sensores electrónicos y control de variables críticas para la industria de procesos en México.">
   <meta property="og:url" content="https://noxflowprocess.com/">
+  <meta property="og:image" content="https://noxflowprocess.com/logo-noxflow.jpg">
   <meta property="og:locale" content="es_MX">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta name="twitter:description" content="Comercialización e integración de instrumentación mecánica y sensores electrónicos para procesos industriales.">
+  <meta name="twitter:image" content="https://noxflowprocess.com/logo-noxflow.jpg">
 
-  <!-- Favicon Personalizado (Isotipo N en Verde RAL 6024 y Blanco) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 210'%3E%3Crect width='320' height='210' rx='36' fill='%230B0E11'/%3E%3Cpath d='M 18 152 C 62 152, 74 48, 118 48 C 162 48, 174 136, 216 136 C 258 136, 268 52, 304 52' fill='none' stroke='%23308446' stroke-width='22' stroke-linecap='butt'/%3E%3Cpath d='M 18 182 C 62 182, 74 78, 118 78 C 123 78, 127 79, 131 82' fill='none' stroke='%23FFFFFF' stroke-width='22' stroke-linecap='butt'/%3E%3Cpath d='M 129 94 C 156 122, 174 166, 216 166 C 258 166, 268 82, 304 82' fill='none' stroke='%23FFFFFF' stroke-width='22' stroke-linecap='butt'/%3E%3C/svg%3E">
+  <!-- Favicon con tu Logotipo Original -->
+  <link rel="icon" type="image/jpeg" href="logo-noxflow.jpg">
 
   <!-- Tipografía Corporativa Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,7 +69,7 @@
       top: 0;
       width: 100%;
       z-index: 1000;
-      background: rgba(9, 12, 14, 0.92);
+      background: rgba(9, 12, 14, 0.94);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -75,44 +77,61 @@
     .nav-container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0.9rem 1.5rem;
+      padding: 0.85rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
 
     .brand-link {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 0.85rem;
       text-decoration: none;
     }
 
-    .brand-logo-svg {
-      width: 52px;
-      height: auto;
-      display: block;
+    /* Cápsula blanca que preserva el contraste del logo original sin alterar su forma */
+    .brand-logo-box {
+      background-color: #FFFFFF;
+      padding: 5px 9px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
     }
 
+    .brand-logo-img {
+      height: 30px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    /* Alineación tipográfica calibrada: NOXFLOW arriba y PROCESS SOLUTIONS debajo al mismo ancho */
     .brand-text {
-      display: flex;
+      display: inline-flex;
       flex-direction: column;
-      line-height: 1.1;
+      width: max-content;
     }
 
     .brand-title {
-      font-size: 1.25rem;
+      font-size: 1.5rem;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.12em;
+      margin-right: -0.12em;
       color: #FFFFFF;
+      line-height: 1.05;
     }
 
     .brand-subtitle {
-      font-size: 0.68rem;
+      font-size: 0.655rem;
       font-weight: 700;
-      letter-spacing: 0.18em;
+      letter-spacing: 0.173em;
+      margin-right: -0.173em;
       color: #FFFFFF;
-      margin-top: 2px;
+      margin-top: 3px;
+      line-height: 1;
     }
 
     .brand-subtitle span {
@@ -122,7 +141,7 @@
     nav ul {
       display: flex;
       list-style: none;
-      gap: 1.75rem;
+      gap: 1.65rem;
       align-items: center;
     }
 
@@ -162,10 +181,10 @@
       cursor: pointer;
     }
 
-    /* Sección Hero / Inicio */
+    /* Sección Hero / Inicio (Limpia, sin recuadro de logotipo) */
     .hero {
-      padding: 8.5rem 1.5rem 5.5rem;
-      background: radial-gradient(circle at 80% 20%, var(--ral-green-glow), transparent 45%),
+      padding: 9rem 1.5rem 6rem;
+      background: radial-gradient(circle at 75% 25%, var(--ral-green-glow), transparent 45%),
                   linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -173,10 +192,10 @@
     .hero-container {
       max-width: 1200px;
       margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 3rem;
-      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 780px;
     }
 
     .hero-tag {
@@ -192,10 +211,10 @@
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-size: clamp(2.1rem, 4.2vw, 3.25rem);
       font-weight: 800;
       line-height: 1.15;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.35rem;
       color: #FFFFFF;
     }
 
@@ -204,10 +223,10 @@
     }
 
     .hero p {
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       color: var(--text-secondary);
-      max-width: 620px;
-      margin-bottom: 2.25rem;
+      max-width: 680px;
+      margin-bottom: 2.35rem;
     }
 
     .hero-actions {
@@ -254,28 +273,6 @@
     .btn-secondary:hover {
       border-color: var(--ral-green);
       color: var(--ral-green);
-    }
-
-    .hero-visual-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      border-top: 3px solid var(--ral-green);
-      border-radius: 12px;
-      padding: 2.5rem 2rem;
-      text-align: center;
-    }
-
-    .hero-visual-box svg {
-      width: 170px;
-      height: auto;
-      margin: 0 auto 1.25rem;
-      display: block;
-    }
-
-    .hero-visual-box p {
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-      margin-bottom: 0;
     }
 
     /* Secciones Generales */
@@ -564,9 +561,6 @@
 
     /* Responsivo */
     @media (max-width: 860px) {
-      .hero-container {
-        grid-template-columns: 1fr;
-      }
       .menu-toggle {
         display: block;
       }
@@ -594,12 +588,9 @@
   <header>
     <div class="nav-container">
       <a href="#inicio" class="brand-link" aria-label="NoxFlow Process Solutions Inicio">
-        <!-- Isotipo N Vectorizado (Verde RAL 6024 + Blanco Puro) -->
-        <svg class="brand-logo-svg" viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo NoxFlow">
-          <path d="M 14 152 C 60 152, 72 46, 118 46 C 164 46, 176 136, 218 136 C 260 136, 270 50, 308 50" fill="none" stroke="#308446" stroke-width="22" stroke-linecap="butt"/>
-          <path d="M 14 182 C 60 182, 72 76, 118 76 C 123 76, 127 77, 131 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
-          <path d="M 129 92 C 156 122, 176 166, 218 166 C 260 166, 270 80, 308 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
-        </svg>
+        <div class="brand-logo-box">
+          <img src="logo-noxflow.jpg" alt="Logotipo NoxFlow Process Solutions" class="brand-logo-img">
+        </div>
         <div class="brand-text">
           <span class="brand-title">NOXFLOW</span>
           <span class="brand-subtitle"><span>PROCESS</span> SOLUTIONS</span>
@@ -623,7 +614,7 @@
   <!-- Sección Inicio -->
   <section id="inicio" class="hero">
     <div class="hero-container">
-      <div>
+      <div class="hero-content">
         <span class="hero-tag">Control y Medición de Procesos</span>
         <h1>Precisión técnica e integración para <span>procesos industriales</span></h1>
         <p>
@@ -636,15 +627,6 @@
           <a href="#instrumentacion" class="btn-secondary">Explorar soluciones</a>
         </div>
       </div>
-
-      <div class="hero-visual-box">
-        <svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emblema NoxFlow Process">
-          <path d="M 14 152 C 60 152, 72 46, 118 46 C 164 46, 176 136, 218 136 C 260 136, 270 50, 308 50" fill="none" stroke="#308446" stroke-width="22" stroke-linecap="butt"/>
-          <path d="M 14 182 C 60 182, 72 76, 118 76 C 123 76, 127 77, 131 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
-          <path d="M 129 92 C 156 122, 176 166, 218 166 C 260 166, 270 80, 308 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
-        </svg>
-        <p>Suministro técnico, selección de equipos y soporte comercial para continuidad operativa en planta.</p>
-      </div>
     </div>
   </section>
 
@@ -655,7 +637,7 @@
         <span class="section-label">Línea de Proceso 01</span>
         <h2>Instrumentación Mecánica</h2>
         <div class="section-divider"></div>
-        <p>Equipos robustos de lectura local y regulación diseñados para soportar condiciones exigentes de temperatura, presión y limpieza en línea.</p>
+        <p>Equipos robustos de lectura local y acondicionamiento diseñados para soportar condiciones exigentes de temperatura, presión y limpieza en línea.</p>
       </div>
 
       <div class="cards-grid">
@@ -669,7 +651,7 @@
         </div>
         <div class="tech-card">
           <h3>Regulación y Accesorios de Línea</h3>
-          <p>Válvulas de control, mirillas de flujo, reguladores de presión y refaccionamiento especializado para mantener la estabilidad hidráulica de la operación.</p>
+          <p>Reguladores de presión de aire para instrumentación, sellos de diafragma, termopozos, sifones y adaptadores sanitarios para proteger y calibrar cada punto de medición.</p>
         </div>
       </div>
     </div>
