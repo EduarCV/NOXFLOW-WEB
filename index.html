@@ -1,108 +1,825 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- SEO y Corrección de Búsqueda para Google -->
-    <meta name="keywords" content="nox flow, nowflow, noxflow process, instrumentación sanitaria, metrología farmacéutica, sensores electrónicos, automatización alimenticia, Tema Vasconi, Trafag, medidores de presión México">
-    <meta name="description" content="Soluciones especializadas en instrumentación, metrología y automatización para la industria de grado alimenticio y farmacéutico en México.">
-    
-    <title>NoxFlow Process | Instrumentación Sanitaria</title>
-    
-    <!-- Tipografías: Montserrat para Logo/Títulos, Inter para Párrafos -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Montserrat:wght@900&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Diseño Base y Reseteo */
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        
-        /* Línea superior Verde Tráfico y Fondo Industrial */
-        body { 
-            font-family: 'Inter', sans-serif; 
-            background-color: #0f1014; 
-            color: #ffffff; 
-            line-height: 1.6; 
-            border-top: 5px solid #308446; 
-        }
-        
-        a { text-decoration: none; color: inherit; }
-        
-        /* Barra de Navegación */
-        header { display: flex; justify-content: space-between; align-items: center; padding: 25px 5%; border-bottom: 1px solid #222; background-color: #0f1014; }
-        
-        /* Logotipo con tipografía Montserrat */
-        .logo { font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; }
-        .logo span { color: #308446; /* Verde Tráfico RAL 6024 */ }
-        
-        nav ul { list-style: none; display: flex; gap: 30px; }
-        nav ul li a { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #888; transition: color 0.3s; }
-        nav ul li a:hover { color: #ffffff; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Principal y Variantes de Marca -->
+  <title>NoxFlow Process Solutions | Instrumentación y Control de Procesos</title>
+  <meta name="description" content="NoxFlow Process Solutions: comercialización e integración especializada en instrumentación mecánica, sensores electrónicos y control de procesos industriales en México.">
+  <meta name="keywords" content="NoxFlow, NoxFlow Process, NoxFlow Process Solutions, NoxFlow Procesos, instrumentación industrial, sensores electrónicos, control de procesos, válvulas e instrumentación México">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://noxflowprocess.com/">
 
-        /* Sección Principal (Hero) */
-        .hero { padding: 140px 5%; max-width: 900px; }
-        .hero h1 { font-family: 'Montserrat', sans-serif; font-size: 52px; font-weight: 900; line-height: 1.1; margin-bottom: 24px; text-transform: uppercase; letter-spacing: -1px; }
-        .hero p { font-size: 18px; color: #a0a0a0; max-width: 650px; margin-bottom: 45px; font-weight: 300; }
-        
-        /* Botón Verde Tráfico */
-        .btn { display: inline-block; background-color: #308446; color: #ffffff; padding: 18px 36px; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; border-radius: 3px; transition: background-color 0.3s; }
-        .btn:hover { background-color: #256b37; }
+  <!-- Tarjetas de Vista Previa (WhatsApp, LinkedIn, Correo) - Sin datos personales -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NoxFlow Process Solutions">
+  <meta property="og:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
+  <meta property="og:description" content="Soluciones técnicas en instrumentación mecánica, sensores electrónicos y control de variables críticas para la industria de procesos en México.">
+  <meta property="og:url" content="https://noxflowprocess.com/">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
+  <meta name="twitter:description" content="Comercialización e integración de instrumentación mecánica y sensores electrónicos para procesos industriales.">
 
-        /* Sección de Contacto */
-        .contact-section { padding: 80px 5%; background-color: #16181d; border-top: 1px solid #222; margin-top: 40px; }
-        .contact-section h2 { font-family: 'Montserrat', sans-serif; font-size: 20px; font-weight: 900; margin-bottom: 30px; color: #308446; text-transform: uppercase; letter-spacing: 1px; }
-        
-        .contact-grid { display: flex; flex-direction: column; gap: 20px; }
-        .contact-item { display: flex; flex-direction: column; }
-        .contact-label { font-size: 12px; text-transform: uppercase; color: #666; font-weight: 700; letter-spacing: 1px; margin-bottom: 5px; }
-        .contact-data { font-size: 20px; font-weight: 300; color: #fff; }
-        
-        /* Adaptación para pantallas pequeñas (iPad vertical y celulares) */
-        @media (max-width: 768px) {
-            header { flex-direction: column; gap: 20px; text-align: center; }
-            nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
-            .hero { padding: 80px 5%; }
-            .hero h1 { font-size: 36px; }
-        }
-    </style>
+  <!-- Favicon Personalizado (Isotipo N en Verde RAL 6024 y Blanco) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 210'%3E%3Crect width='320' height='210' rx='36' fill='%230B0E11'/%3E%3Cpath d='M 18 152 C 62 152, 74 48, 118 48 C 162 48, 174 136, 216 136 C 258 136, 268 52, 304 52' fill='none' stroke='%23308446' stroke-width='22' stroke-linecap='butt'/%3E%3Cpath d='M 18 182 C 62 182, 74 78, 118 78 C 123 78, 127 79, 131 82' fill='none' stroke='%23FFFFFF' stroke-width='22' stroke-linecap='butt'/%3E%3Cpath d='M 129 94 C 156 122, 174 166, 216 166 C 258 166, 268 82, 304 82' fill='none' stroke='%23FFFFFF' stroke-width='22' stroke-linecap='butt'/%3E%3C/svg%3E">
+
+  <!-- Tipografía Corporativa Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-primary: #090C0E;
+      --bg-secondary: #11161B;
+      --bg-card: #161C22;
+      --ral-green: #308446;
+      --ral-green-hover: #266B38;
+      --ral-green-glow: rgba(48, 132, 70, 0.18);
+      --text-primary: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Navegación Superior */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(9, 12, 14, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+    }
+
+    .brand-logo-svg {
+      width: 52px;
+      height: auto;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: #FFFFFF;
+    }
+
+    .brand-subtitle {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      color: #FFFFFF;
+      margin-top: 2px;
+    }
+
+    .brand-subtitle span {
+      color: var(--ral-green);
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.75rem;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: color 0.25s ease;
+    }
+
+    nav a:hover {
+      color: var(--ral-green);
+    }
+
+    .nav-cta {
+      background-color: var(--ral-green);
+      color: #FFFFFF !important;
+      padding: 0.55rem 1.1rem;
+      border-radius: 6px;
+      transition: background-color 0.25s ease !important;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--ral-green-hover) !important;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-subtle);
+      color: #FFFFFF;
+      padding: 0.45rem 0.7rem;
+      border-radius: 6px;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    /* Sección Hero / Inicio */
+    .hero {
+      padding: 8.5rem 1.5rem 5.5rem;
+      background: radial-gradient(circle at 80% 20%, var(--ral-green-glow), transparent 45%),
+                  linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ral-green);
+      border-left: 3px solid var(--ral-green);
+      padding-left: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      color: #FFFFFF;
+    }
+
+    .hero h1 span {
+      color: var(--ral-green);
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 2.25rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background-color: var(--ral-green);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.95rem 1.75rem;
+      border-radius: 6px;
+      transition: all 0.25s ease;
+      box-shadow: 0 8px 24px rgba(48, 132, 70, 0.28);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--ral-green-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background-color: transparent;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 0.95rem 1.5rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+      transition: all 0.25s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ral-green);
+      color: var(--ral-green);
+    }
+
+    .hero-visual-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-top: 3px solid var(--ral-green);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+    }
+
+    .hero-visual-box svg {
+      width: 170px;
+      height: auto;
+      margin: 0 auto 1.25rem;
+      display: block;
+    }
+
+    .hero-visual-box p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 0;
+    }
+
+    /* Secciones Generales */
+    section {
+      padding: 5rem 1.5rem;
+    }
+
+    .section-container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+    }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--ral-green);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-divider {
+      width: 64px;
+      height: 4px;
+      background-color: var(--ral-green);
+      border-radius: 2px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      max-width: 720px;
+      margin-top: 1rem;
+      font-size: 0.98rem;
+    }
+
+    /* Tarjetas de Soluciones */
+    .bg-alt {
+      background-color: var(--bg-secondary);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .tech-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.85rem;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .tech-card:hover {
+      border-color: var(--ral-green);
+      transform: translateY(-3px);
+    }
+
+    .tech-card h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .tech-card h3::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-color: var(--ral-green);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .tech-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* Sección Clientes */
+    .clients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .client-sector-card {
+      background: linear-gradient(145deg, var(--bg-card), #12171D);
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--ral-green);
+      border-radius: 8px;
+      padding: 1.75rem;
+    }
+
+    .client-sector-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 0.5rem;
+    }
+
+    .client-sector-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    /* Sección Contacto Directo */
+    .contact-wrapper {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+
+    .contact-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .contact-top h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-top p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      max-width: 600px;
+    }
+
+    .btn-reveal {
+      background-color: var(--ral-green);
+      color: #FFFFFF;
+      border: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 0.9rem 1.6rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.25s ease;
+    }
+
+    .btn-reveal:hover {
+      background-color: var(--ral-green-hover);
+    }
+
+    .contact-channels {
+      display: none;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-subtle);
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .contact-channels.active {
+      display: grid;
+    }
+
+    .channel-box {
+      background-color: var(--bg-primary);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .channel-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ral-green);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    .channel-link {
+      display: inline-block;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      text-decoration: none;
+      margin-bottom: 0.45rem;
+      transition: color 0.2s ease;
+      word-break: break-all;
+    }
+
+    .channel-link:hover {
+      color: var(--ral-green);
+    }
+
+    .channel-hint {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .copy-btn {
+      margin-top: 0.75rem;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.4rem 0.85rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--ral-green);
+      color: #FFFFFF;
+    }
+
+    /* Botón Flotante de WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 999;
+      background-color: var(--ral-green);
+      color: #FFFFFF;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.25rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--ral-green-hover);
+      transform: translateY(-3px);
+    }
+
+    .whatsapp-float svg {
+      width: 22px;
+      height: 22px;
+      fill: #FFFFFF;
+    }
+
+    /* Pie de Página */
+    footer {
+      background-color: #060809;
+      border-top: 1px solid var(--border-subtle);
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+    }
+
+    footer span {
+      color: var(--ral-green);
+      font-weight: 700;
+    }
+
+    /* Responsivo */
+    @media (max-width: 860px) {
+      .hero-container {
+        grid-template-columns: 1fr;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: var(--bg-secondary);
+        padding: 1.5rem;
+        border-bottom: 1px solid var(--border-subtle);
+        gap: 1.1rem;
+      }
+      nav ul.open {
+        display: flex;
+      }
+    }
+  </style>
 </head>
 <body>
 
-    <header>
-        <div class="logo">NOXFLOW <span>PROCESS</span></div>
-        <nav>
-            <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Instrumentación Mecánica</a></li>
-                <li><a href="#">Sensores Electrónicos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- Encabezado y Navegación -->
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="brand-link" aria-label="NoxFlow Process Solutions Inicio">
+        <!-- Isotipo N Vectorizado (Verde RAL 6024 + Blanco Puro) -->
+        <svg class="brand-logo-svg" viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logotipo NoxFlow">
+          <path d="M 14 152 C 60 152, 72 46, 118 46 C 164 46, 176 136, 218 136 C 260 136, 270 50, 308 50" fill="none" stroke="#308446" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M 14 182 C 60 182, 72 76, 118 76 C 123 76, 127 77, 131 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M 129 92 C 156 122, 176 166, 218 166 C 260 166, 270 80, 308 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">NOXFLOW</span>
+          <span class="brand-subtitle"><span>PROCESS</span> SOLUTIONS</span>
+        </div>
+      </a>
 
-    <main>
-        <section class="hero">
-            <h1>Integración y control<br>de procesos sanitarios</h1>
-            <p>Soluciones especializadas en instrumentación, metrología y automatización para la industria de grado alimenticio y farmacéutico en México. Medición exacta para procesos críticos.</p>
-            <a href="#contacto" class="btn">Contactar con un experto</a>
-        </section>
+      <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
 
-        <!-- Bloque de Contacto -->
-        <section id="contacto" class="contact-section">
-            <h2>Contacto Directo</h2>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <span class="contact-label">Línea Directa y WhatsApp</span>
-                    <span class="contact-data">+52 55 5191 9944</span>
-                </div>
-                <div class="contact-item">
-                    <span class="contact-label">Correo Corporativo</span>
-                    <span class="contact-data">carmona.eduardo@noxflowprocess.com</span>
-                </div>
-            </div>
-        </section>
-    </main>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#inicio" onclick="closeMenu()">Inicio</a></li>
+          <li><a href="#instrumentacion" onclick="closeMenu()">Instrumentación Mecánica</a></li>
+          <li><a href="#sensores" onclick="closeMenu()">Sensores Electrónicos</a></li>
+          <li><a href="#clientes" onclick="closeMenu()">Clientes</a></li>
+          <li><a href="#contacto" class="nav-cta" onclick="revealAndClose()">Contacto Directo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
+  <!-- Sección Inicio -->
+  <section id="inicio" class="hero">
+    <div class="hero-container">
+      <div>
+        <span class="hero-tag">Control y Medición de Procesos</span>
+        <h1>Precisión técnica e integración para <span>procesos industriales</span></h1>
+        <p>
+          En <strong>NoxFlow Process Solutions</strong> comercializamos e integramos equipos especializados de instrumentación mecánica y sensores electrónicos para las industrias alimenticia, farmacéutica y de manufactura crítica en México.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/525551919944?text=Hola%20equipo%20NoxFlow%2C%20me%20gustar%C3%ADa%20solicitar%20asesor%C3%ADa%20t%C3%A9cnica%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Contactar con un experto
+          </a>
+          <a href="#instrumentacion" class="btn-secondary">Explorar soluciones</a>
+        </div>
+      </div>
+
+      <div class="hero-visual-box">
+        <svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emblema NoxFlow Process">
+          <path d="M 14 152 C 60 152, 72 46, 118 46 C 164 46, 176 136, 218 136 C 260 136, 270 50, 308 50" fill="none" stroke="#308446" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M 14 182 C 60 182, 72 76, 118 76 C 123 76, 127 77, 131 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
+          <path d="M 129 92 C 156 122, 176 166, 218 166 C 260 166, 270 80, 308 80" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linecap="butt"/>
+        </svg>
+        <p>Suministro técnico, selección de equipos y soporte comercial para continuidad operativa en planta.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Instrumentación Mecánica -->
+  <section id="instrumentacion">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Línea de Proceso 01</span>
+        <h2>Instrumentación Mecánica</h2>
+        <div class="section-divider"></div>
+        <p>Equipos robustos de lectura local y regulación diseñados para soportar condiciones exigentes de temperatura, presión y limpieza en línea.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="tech-card">
+          <h3>Manómetros Sanitarios e Industriales</h3>
+          <p>Medición directa de presión con sello de diafragma y conexiones sanitarias tipo Clamp, diseñados para procesos higiénicos y líneas de vapor o fluidos.</p>
+        </div>
+        <div class="tech-card">
+          <h3>Termómetros Bimetálicos y de Proceso</h3>
+          <p>Lectura térmica confiable en tanques, tuberías e intercambiadores de calor con vástagos en acero inoxidable y carátulas de alta visibilidad.</p>
+        </div>
+        <div class="tech-card">
+          <h3>Regulación y Accesorios de Línea</h3>
+          <p>Válvulas de control, mirillas de flujo, reguladores de presión y refaccionamiento especializado para mantener la estabilidad hidráulica de la operación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Sensores Electrónicos -->
+  <section id="sensores" class="bg-alt">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Línea de Proceso 02</span>
+        <h2>Sensores Electrónicos</h2>
+        <div class="section-divider"></div>
+        <p>Transmisores y elementos primarios de alta exactitud para monitoreo continuo y automatización de variables críticas en tiempo real.</p>
+      </div>
+
+      <div class="cards-grid">
+        <div class="tech-card">
+          <h3>Transmisores de Presión y Nivel</h3>
+          <p>Sensores electrónicos con salida analógica y digital para control preciso de inventario en silos, tanques de mezcla y líneas presurizadas.</p>
+        </div>
+        <div class="tech-card">
+          <h3>Sensores de Temperatura RTD y Pt100</h3>
+          <p>Respuesta rápida y alta repetibilidad térmica para procesos de pasteurización, cocción, enfriamiento y control estricto de calidad.</p>
+        </div>
+        <div class="tech-card">
+          <h3>Medición de Flujo y Conductividad</h3>
+          <p>Instrumentación electrónica para dosificación exacta, control de fases en sistemas CIP y trazabilidad de consumo en planta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Clientes -->
+  <section id="clientes">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Cobertura y Enfoque Sectorial</span>
+        <h2>Clientes</h2>
+        <div class="section-divider"></div>
+        <p>Atendemos directamente a departamentos de ingeniería, mantenimiento, proyectos y compras industriales en plantas de manufactura que exigen respuesta técnica ágil y suministro confiable.</p>
+      </div>
+
+      <div class="clients-grid">
+        <div class="client-sector-card">
+          <h3>Industria Alimenticia y Láctea</h3>
+          <p>Plantas procesadoras de lácteos, cárnicos, confitería y alimentos procesados que requieren instrumentación higiénica y refaccionamiento oportuno.</p>
+        </div>
+        <div class="client-sector-card">
+          <h3>Industria de Bebidas y Embotellado</h3>
+          <p>Líneas de producción continua, sistemas de filtración y centrales CIP con altos estándares de medición de flujo, presión y temperatura.</p>
+        </div>
+        <div class="client-sector-card">
+          <h3>Industria Farmacéutica y Cosmética</h3>
+          <p>Operaciones de alta pureza y control estricto de variables críticas donde la exactitud metrológica es indispensable para el lote.</p>
+        </div>
+        <div class="client-sector-card">
+          <h3>Ingeniería, Mantenimiento y Compras</h3>
+          <p>Aliado comercial para gerentes de planta, integradores y compradores técnicos en México que buscan cotizaciones claras y seguimiento puntual.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto Directo -->
+  <section id="contacto" class="bg-alt">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-label">Atención Comercial y Técnica</span>
+        <h2>Contacto Directo</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-top">
+          <div>
+            <h3>¿Necesitas cotizar un equipo o refacción?</h3>
+            <p>Despliega nuestros canales directos para enviarnos tu requerimiento, número de parte o fotografía de placa de datos.</p>
+          </div>
+          <button type="button" class="btn-reveal" onclick="toggleContact()">Mostrar canales de contacto</button>
+        </div>
+
+        <div id="contact-channels" class="contact-channels">
+          <!-- Canal WhatsApp -->
+          <div class="channel-box">
+            <span class="channel-label">WhatsApp Comercial</span>
+            <a href="https://wa.me/525551919944?text=Hola%20equipo%20NoxFlow%2C%20me%20gustar%C3%ADa%20solicitar%20asesor%C3%ADa%20t%C3%A9cnica%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="channel-link">
+              +52 55 5191 9944
+            </a>
+            <p class="channel-hint">Haz clic en el número para abrir WhatsApp automáticamente y enviarnos mensaje.</p>
+          </div>
+
+          <!-- Canal Correo de Contacto -->
+          <div class="channel-box">
+            <span class="channel-label">Correo de contacto</span>
+            <a href="mailto:ventas@noxflowprocess.com?subject=Solicitud%20de%20Cotizaci%C3%B3n%20-%20NoxFlow%20Process" class="channel-link">
+              ventas@noxflowprocess.com
+            </a>
+            <p class="channel-hint">Haz clic en el correo para redactar un mensaje directo a nuestro departamento de ventas.</p>
+            <button type="button" class="copy-btn" onclick="copyEmail(this)">Copiar dirección de correo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a href="https://wa.me/525551919944?text=Hola%20equipo%20NoxFlow%2C%20me%20gustar%C3%ADa%20solicitar%20asesor%C3%ADa%20t%C3%A9cnica%20y%20cotizaci%C3%B3n." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Enviar mensaje por WhatsApp a NoxFlow">
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.398L3.1 29.01l6.786-1.78a12.74 12.74 0 0 0 6.118 1.56h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.43h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-4.026 1.056 1.074-3.924-.252-.402a10.59 10.59 0 0 1-1.626-5.648c0-5.864 4.772-10.636 10.638-10.636 2.84 0 5.51 1.108 7.518 3.116a10.566 10.566 0 0 1 3.114 7.524c0 5.864-4.772 10.626-10.638 10.626zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.826 1.04-1.012 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.56.16-.186.212-.32.32-.532.106-.214.052-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.294.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.16-1.52.266-.746.266-1.386.186-1.52-.08-.132-.292-.212-.612-.372z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Pie de Página -->
+  <footer>
+    <p>&copy; 2026 <span>NoxFlow Process Solutions</span>. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('open');
+    }
+
+    function closeMenu() {
+      document.getElementById('nav-menu').classList.remove('open');
+    }
+
+    function toggleContact() {
+      const box = document.getElementById('contact-channels');
+      box.classList.toggle('active');
+    }
+
+    function revealAndClose() {
+      closeMenu();
+      document.getElementById('contact-channels').classList.add('active');
+    }
+
+    function copyEmail(btn) {
+      navigator.clipboard.writeText('ventas@noxflowprocess.com').then(function() {
+        const originalText = btn.textContent;
+        btn.textContent = '✓ Correo copiado';
+        btn.style.borderColor = '#308446';
+        btn.style.color = '#FFFFFF';
+        setTimeout(function() {
+          btn.textContent = originalText;
+          btn.style.borderColor = '';
+          btn.style.color = '';
+        }, 2500);
+      });
+    }
+  </script>
 </body>
 </html>
