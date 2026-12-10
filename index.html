@@ -4,28 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <!-- SEO Principal y Variantes de Marca (Sin referencias a válvulas) -->
+  <!-- SEO Principal y Variantes de Marca -->
   <title>NoxFlow Process Solutions | Instrumentación y Control de Procesos</title>
   <meta name="description" content="NoxFlow Process Solutions: comercialización e integración especializada en instrumentación mecánica, sensores electrónicos y control de procesos industriales en México.">
   <meta name="keywords" content="NoxFlow, NoxFlow Process, NoxFlow Process Solutions, NoxFlow Procesos, instrumentación industrial, sensores electrónicos, control de procesos, metrología e instrumentación México">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://noxflowprocess.com/">
 
-  <!-- Tarjetas de Vista Previa (WhatsApp, LinkedIn, Correo) - Sin datos personales -->
+  <!-- Tarjetas de Vista Previa (WhatsApp, LinkedIn, Correo) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NoxFlow Process Solutions">
   <meta property="og:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta property="og:description" content="Soluciones técnicas en instrumentación mecánica, sensores electrónicos y control de variables críticas para la industria de procesos en México.">
   <meta property="og:url" content="https://noxflowprocess.com/">
-  <meta property="og:image" content="https://noxflowprocess.com/logo-noxflow.jpg">
+  <meta property="og:image" content="https://noxflowprocess.com/favicon.jpg">
   <meta property="og:locale" content="es_MX">
-  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta name="twitter:description" content="Comercialización e integración de instrumentación mecánica y sensores electrónicos para procesos industriales.">
-  <meta name="twitter:image" content="https://noxflowprocess.com/logo-noxflow.jpg">
+  <meta name="twitter:image" content="https://noxflowprocess.com/favicon.jpg">
 
-  <!-- Favicon con tu Logotipo Original -->
-  <link rel="icon" type="image/jpeg" href="logo-noxflow.jpg">
+  <!-- Favicon Cuadrado 1:1 para Navegadores y Google Search -->
+  <link rel="icon" type="image/jpeg" href="favicon.jpg">
+  <link rel="apple-touch-icon" href="favicon.jpg">
 
   <!-- Tipografía Corporativa Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,7 +70,7 @@
       top: 0;
       width: 100%;
       z-index: 1000;
-      background: rgba(9, 12, 14, 0.94);
+      background: rgba(9, 12, 14, 0.95);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -90,22 +91,12 @@
       text-decoration: none;
     }
 
-    /* Cápsula blanca que preserva el contraste del logo original sin alterar su forma */
-    .brand-logo-box {
-      background-color: #FFFFFF;
-      padding: 5px 9px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
+    /* Fusión óptica: vuelve invisible el fondo negro de la imagen sobre el encabezado oscuro */
     .brand-logo-img {
-      height: 30px;
+      height: 38px;
       width: auto;
       display: block;
-      object-fit: contain;
+      mix-blend-mode: lighten;
     }
 
     /* Alineación tipográfica calibrada: NOXFLOW arriba y PROCESS SOLUTIONS debajo al mismo ancho */
@@ -181,7 +172,7 @@
       cursor: pointer;
     }
 
-    /* Sección Hero / Inicio (Limpia, sin recuadro de logotipo) */
+    /* Sección Hero / Inicio */
     .hero {
       padding: 9rem 1.5rem 6rem;
       background: radial-gradient(circle at 75% 25%, var(--ral-green-glow), transparent 45%),
@@ -588,9 +579,7 @@
   <header>
     <div class="nav-container">
       <a href="#inicio" class="brand-link" aria-label="NoxFlow Process Solutions Inicio">
-        <div class="brand-logo-box">
-          <img src="logo-noxflow.jpg" alt="Logotipo NoxFlow Process Solutions" class="brand-logo-img">
-        </div>
+        <img src="logo-noxflow.jpg" alt="Logotipo NoxFlow Process Solutions" class="brand-logo-img">
         <div class="brand-text">
           <span class="brand-title">NOXFLOW</span>
           <span class="brand-subtitle"><span>PROCESS</span> SOLUTIONS</span>
