@@ -17,16 +17,16 @@
   <meta property="og:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta property="og:description" content="Soluciones técnicas en instrumentación mecánica, sensores electrónicos y control de variables críticas para la industria de procesos en México.">
   <meta property="og:url" content="https://noxflowprocess.com/">
-  <meta property="og:image" content="https://noxflowprocess.com/favicon.jpg">
+  <meta property="og:image" content="https://noxflowprocess.com/favicon.jpg?v=2">
   <meta property="og:locale" content="es_MX">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="NoxFlow Process Solutions | Instrumentación y Control de Procesos">
   <meta name="twitter:description" content="Comercialización e integración de instrumentación mecánica y sensores electrónicos para procesos industriales.">
-  <meta name="twitter:image" content="https://noxflowprocess.com/favicon.jpg">
+  <meta name="twitter:image" content="https://noxflowprocess.com/favicon.jpg?v=2">
 
   <!-- Favicon Cuadrado 1:1 para Navegadores y Google Search -->
-  <link rel="icon" type="image/jpeg" href="favicon.jpg">
-  <link rel="apple-touch-icon" href="favicon.jpg">
+  <link rel="icon" type="image/jpeg" href="favicon.jpg?v=2">
+  <link rel="apple-touch-icon" href="favicon.jpg?v=2">
 
   <!-- Tipografía Corporativa Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,7 +70,7 @@
       top: 0;
       width: 100%;
       z-index: 1000;
-      background: rgba(9, 12, 14, 0.95);
+      background: rgba(9, 12, 14, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -78,7 +78,7 @@
     .nav-container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0.85rem 1.5rem;
+      padding: 0.95rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -87,19 +87,19 @@
     .brand-link {
       display: inline-flex;
       align-items: center;
-      gap: 0.85rem;
+      gap: 1rem;
       text-decoration: none;
     }
 
-    /* Fusión óptica: vuelve invisible el fondo negro de la imagen sobre el encabezado oscuro */
+    /* Logotipo más grande y sin fondo negro mediante fusión óptica */
     .brand-logo-img {
-      height: 38px;
+      height: 50px;
       width: auto;
       display: block;
       mix-blend-mode: lighten;
     }
 
-    /* Alineación tipográfica calibrada: NOXFLOW arriba y PROCESS SOLUTIONS debajo al mismo ancho */
+    /* Tipografía ampliada y perfectamente alineada al mismo ancho */
     .brand-text {
       display: inline-flex;
       flex-direction: column;
@@ -107,21 +107,21 @@
     }
 
     .brand-title {
-      font-size: 1.5rem;
+      font-size: 1.85rem;
       font-weight: 800;
       letter-spacing: 0.12em;
       margin-right: -0.12em;
       color: #FFFFFF;
-      line-height: 1.05;
+      line-height: 1.02;
     }
 
     .brand-subtitle {
-      font-size: 0.655rem;
+      font-size: 0.808rem;
       font-weight: 700;
       letter-spacing: 0.173em;
       margin-right: -0.173em;
       color: #FFFFFF;
-      margin-top: 3px;
+      margin-top: 4px;
       line-height: 1;
     }
 
@@ -174,7 +174,7 @@
 
     /* Sección Hero / Inicio */
     .hero {
-      padding: 9rem 1.5rem 6rem;
+      padding: 9.5rem 1.5rem 6rem;
       background: radial-gradient(circle at 75% 25%, var(--ral-green-glow), transparent 45%),
                   linear-gradient(180deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
       border-bottom: 1px solid var(--border-subtle);
@@ -551,7 +551,16 @@
     }
 
     /* Responsivo */
-    @media (max-width: 860px) {
+    @media (max-width: 920px) {
+      .brand-logo-img {
+        height: 40px;
+      }
+      .brand-title {
+        font-size: 1.48rem;
+      }
+      .brand-subtitle {
+        font-size: 0.646rem;
+      }
       .menu-toggle {
         display: block;
       }
@@ -579,7 +588,7 @@
   <header>
     <div class="nav-container">
       <a href="#inicio" class="brand-link" aria-label="NoxFlow Process Solutions Inicio">
-        <img src="logo-noxflow.jpg" alt="Logotipo NoxFlow Process Solutions" class="brand-logo-img">
+        <img src="logo-noxflow.jpg?v=2" alt="Logotipo NoxFlow Process Solutions" class="brand-logo-img">
         <div class="brand-text">
           <span class="brand-title">NOXFLOW</span>
           <span class="brand-subtitle"><span>PROCESS</span> SOLUTIONS</span>
